@@ -7,7 +7,7 @@ go get -u -v github.com/fatih/color
 - `interface.go`
 ```go 
 type dhtNode interface {
-    Get(k string) (string, bool)
+    	Get(k string) (bool, string)
 	Put(k string, v string) bool
 	Del(k string) bool
 	Run(wg *sync.WaitGroup)
@@ -18,7 +18,7 @@ type dhtNode interface {
 }
 ```
 
-- Overwrite in `userdef.go`
+- `userdef.go`
 ```go
 func NewNode(port int) dhtNode {
     // your code
@@ -26,9 +26,10 @@ func NewNode(port int) dhtNode {
 ```
 
 
-## `Run()` needs `WaitGroup`
+## Specially of `Run(wg *sync.WaitGroup)`
+`Run(wg *sync.WaitGroup)` needs `WaitGroup`
 
-### What may write in your code
+- Implement of `Run()`
 
 ```go
 // in func (n *dhtNode) Run(wg *sync.WaitGroup)
