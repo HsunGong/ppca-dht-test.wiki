@@ -1,5 +1,4 @@
 Welcome to the ppca-dht-test wiki!
-
 # DHT (beta)
 
 ## Overview
