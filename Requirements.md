@@ -1,16 +1,20 @@
-## prepare
+## Preparation
 
 go get -u -v github.com/fatih/color
 
-## `Run` need `WaitGroup`
+## Implement interface we need
+
+
+
+## `Run()` needs `WaitGroup`
 
 ### What may write in your code
 
 ```go
-func (n *dhtNode) Run(wg *sync.WaitGroup) {
-	defer func() {
-		// your code
-    }()
+// in func (n *dhtNode) Run(wg *sync.WaitGroup)
+defer func() {
+	// your code
+}()
 ```
 
 ### Explain: We will use `wg` to simulate dht crash
@@ -23,10 +27,10 @@ Simulate real program crash, where a small program can still remained only to fr
 
 - we will check later in `code review`
 
-### Give a e.g.
+### Give an e.g.
 ```go
 	defer func() {
-		n.rpcModule.listener.Close()
+		rpc.listener.Close()
 		close(n.message)
 	}()
 ```
