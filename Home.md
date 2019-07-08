@@ -1,5 +1,8 @@
 Welcome to the ppca-dht-test wiki!
+
 # DHT (beta)
+
+See project at [github](https://github.com/HsunGong/ppca-dht-test/wiki/) [acm wiki](https://acm.sjtu.edu.cn/wiki/PPCA_2019)
 
 ## Overview
 
@@ -7,7 +10,7 @@ Welcome to the ppca-dht-test wiki!
 - From a user perspective, a DHT essentially provides a map interface, with two main operations: `put(key, value)` and `get(key)`. Get will retrieve values stored at a certain key while put (often called announce) will store a value on the network. Note that many values can be stored under the same key.
 - There are many algorithms to implement dht, where **Kademlia** DHT algorithm requires to contact only O(log(N)) nodes for a get operation, N being the number of nodes in the network. This property makes DHTs very scalable as demonstrated.
 
-Mor info in [Wiki:DHT](https://en.wikipedia.org/wiki/Distributed_hash_table)
+More info in [Wiki:DHT](https://en.wikipedia.org/wiki/Distributed_hash_table)
 
 ## Target
 - Use go-lang to implement a DHT with basic functions
