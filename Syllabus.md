@@ -1,7 +1,7 @@
 
-## Syllabus
+# Syllabus
 
-### Schedule
+## Schedule
 - Learn about Golang and at least one DHT protocol
   > **Project 1(Not constrained)**: get close to golang: implement a client-server protocol using golang. With naive tests.
   > forward message and mutli-threads(2 with client and server)
@@ -11,8 +11,7 @@
   > **Project 3\***: implement an application. No test.
 - Bonus: 
   > **Project 4\***implement DHT with another algorithm (as mentioned above in overview), or optimize your application.
-
-### Reference
+## Reference
 
 - Learn Go
 > [A Tour of Go](https://tour.golang.org/)\
@@ -28,3 +27,4 @@
 > [Dixie](https://cit.dixie.edu/cs/3410/asst_chord.php)\
 > [CMU](https://www.cs.cmu.edu/~dga/15-744/S07/lectures/16-dht.pdf)\
 > [MIT](https://pdos.csail.mit.edu/papers/sit-phd-thesis.pdf)
+
