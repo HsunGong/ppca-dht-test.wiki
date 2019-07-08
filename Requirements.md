@@ -25,7 +25,7 @@ func NewNode(port int) dhtNode {
 }
 ```
 
-
+<!--
 ## Specially of `Run(wg *sync.WaitGroup)`
 `Run(wg *sync.WaitGroup)` needs `WaitGroup`
 
@@ -55,6 +55,6 @@ Simulate real program crash, where a small program can still remained only to fr
 		close(n.message)
 	}()
 ```
-
+-->
 
 # TODO: dht-additive
