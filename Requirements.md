@@ -4,6 +4,26 @@ go get -u -v github.com/fatih/color
 
 ## Implement interface we need
 
+- `interface.go`
+```go 
+type dhtNode interface {
+    Get(k string) (string, bool)
+	Put(k string, v string) bool
+	Del(k string) bool
+	Run(wg *sync.WaitGroup)
+	Create()
+	Join(addr string) bool
+	Quit()
+	Ping(addr string) bool
+}
+```
+
+- Overwrite in `userdef.go`
+```go
+func NewNode(port int) dhtNode {
+    // your code
+}
+```
 
 
 ## `Run()` needs `WaitGroup`
