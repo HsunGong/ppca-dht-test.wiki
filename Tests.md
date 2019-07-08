@@ -1,14 +1,15 @@
-## Test(beta)
+
+# Test(beta)
   
-#### Range
+## Range
 
 - nodes in DHT network >= 50
 - `<key, value>` in DHT network >= 1500
 - Give some time for your network to resume stable.
 
-### Contents
+## Contents
 
-#### Requirements
+### Requirements
 
 (1) Implement this interface in `interface.go`
 ```go 
@@ -38,7 +39,7 @@ type dhtNode interface {
 (2) Overwrite in `userdef.go`
 `NewNode()`
 
-#### Tests
+### Tests
 
 - standard test
   > get, put, del, join, quit, ping
@@ -68,3 +69,4 @@ type dhtNode interface {
 - 10% - learn go of navie protocol
 - 60% - DHT tests
 - 30% - Applications with stable network
+
