@@ -1,11 +1,16 @@
 
-# Test(beta)
-  
+# Test of DHT (beta)
+
+## Preparation
+
+Satisify the [requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requirements/).
+
 ## Range
 
-- nodes in DHT network >= 50
-- `<key, value>` in DHT network >= 1500
-- Give some time for your network to resume stable.
+- nodes in DHT network >= 100
+- `<key, value>` in DHT network >= 2000
+
+- Will give some time for your network to resume stable.
 
 ## Contents
 
