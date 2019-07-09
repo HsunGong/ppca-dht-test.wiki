@@ -2,9 +2,9 @@
 
 go get -u -v github.com/fatih/color
 
-## Implement interface we need
+## Implement interface `in your file`
 
-- `interface.go`
+- `interface.go` (Details can be seen in code)
 ```go 
 type dhtNode interface {
     	Get(k string) (bool, string)
@@ -17,6 +17,7 @@ type dhtNode interface {
 	Ping(addr string) bool
 }
 ```
+## `Replace given function` with your code
 
 - `userdef.go`
 ```go
