@@ -2,6 +2,7 @@
 # Syllabus
 
 ## Schedule: Learn about Golang and at least one DHT protocol
+
 ### get close to golang **Project 1(Not constrained)**
 > implement a client-server protocol using golang. With naive tests.
   - for example, `program 1` send msg to `program 2`, `program 2` handles the msg and forward to `program 3`, `program 3` does the action as `program 2` and send msg to `program 1`, `program 1` check msg.
@@ -15,6 +16,8 @@
 
 - Requirements can be seen in [Requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requirements).
 - Detail of tests can be seen in [Tests](https://github.com/HsunGong/ppca-dht-test/wiki/Tests) or source code.
+
+**Can only use packages provided by offical-golang**
 
 ### implement an application. **Project 3\***
 
