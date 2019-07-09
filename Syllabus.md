@@ -11,15 +11,16 @@
 ### Implement a DHT protocol in Go **Project 2**
   > Implement DHT: using any one model is allowed. With naive and strong tests. E.g. chatroom, torrent, dht-filesystem.
 
-- Details can be seen in [Home](https://github.com/HsunGong/ppca-dht-test/wiki) or see reference
+- Details can be seen in [Home](https://github.com/HsunGong/ppca-dht-test/wiki) or [Reference](https://github.com/HsunGong/ppca-dht-test/wiki/Reference)
 
-- Tests can be seen in [Tests](https://github.com/HsunGong/ppca-dht-test/wiki/Tests)
-- Requirements can be seen in [Requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requirements)
+- Requirements can be seen in [Requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requirements).
+- Detail of tests can be seen in [Tests](https://github.com/HsunGong/ppca-dht-test/wiki/Tests) or source code.
 
 ### implement an application. **Project 3\***
 
 > Build a higher level application on top of your DHT
  - No test.
+ - E.g. `dht-chatroom`, `dht-file system`, `dht-torrent`.
 
 ### Bonus: **Project 4\***
   > : implement DHT with another algorithm (as mentioned above in overview), or optimize your application.
