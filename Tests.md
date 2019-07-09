@@ -36,7 +36,13 @@
 从网络中现有的键中随机选择 150 个删除 -->
 
 ## Score
-- 10% - learn go of navie protocol
+
+- 5% - learn go of navie protocol
 - 60% - DHT tests
 - 30% - Applications with stable network
+- 5% - Bonus
 
+
+> [1]: The actual score of this project will be adjusted by other groups' scores.
+
+> [2]: More Bonus scores you get, the higher score you will achieve.
