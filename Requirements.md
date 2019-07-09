@@ -1,3 +1,5 @@
+## only use packages provided by offical-golang
+
 ## Preparation
 
 go get -u -v github.com/fatih/color
