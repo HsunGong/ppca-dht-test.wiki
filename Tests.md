@@ -23,10 +23,10 @@ Satisify the [requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requi
   > del_append info in `<k,v>`
 
 - additive test
-  > get, put, del, join, quit, ping\
+  > more about get, put, del, join, quit, ping\
   > force quit\
   > load(max nodes and max data)\
-  > unstable put and get\
+  <!-- > unstable put and get\ -->
   > mixed put, get, join, quit
 
 <!-- - 初始时由一个 DHT 节点组成网络
