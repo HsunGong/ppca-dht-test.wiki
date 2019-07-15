@@ -42,10 +42,13 @@ Satisify the [requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requi
 
 ## Score
 
-- 5% - learn go of navie protocol
-- 60% - DHT tests
-- 30% - Applications with stable network
-- 5% - Bonus
+- 70% - DHT tests
+- 20% - Applications with stable network
+- 10% - Bonus: more protocols of DHT; more app functions; tests suggestions
+
+- DHT tests: 
+> strong line: 1% wrong rate\
+normal line: 3% wrong rate
 
 
 > [1]: The actual score of this project will be adjusted by other groups' scores.
