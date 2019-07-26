@@ -4,9 +4,9 @@
 
 go get -u -v github.com/fatih/color
 
-## Implement interface `in your file`
+## Implement interface in `your file`
 
-- `interface.go` (Details can be seen in code)
+- `interface.go` (**Details can be seen in code**)
 ```go 
 type dhtNode interface {
     	Get(k string) (bool, string)
