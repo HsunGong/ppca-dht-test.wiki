@@ -17,7 +17,7 @@ Run `ppca-dht -l 0`, which means run all tests.
 > Anything you think is inappropriate can be submitted to the TA and we will change it immediately.
 
 > You can give some advice of improving this test, question like:
-- sleep time is too short\
+- sleep time is too short
 - we can add more tests like `bulabula`
 
 ## Older issues
