@@ -6,13 +6,15 @@ go get -u -v github.com/fatih/color
 
 ## Implement interface in `your file`
 
+**一切以实物(具体代码)为准**
+
 - `interface.go` (**Details can be seen in code**)
 ```go 
 type dhtNode interface {
     	Get(k string) (bool, string)
 	Put(k string, v string) bool
 	Del(k string) bool
-	Run(wg *sync.WaitGroup)
+	Run()
 	Create()
 	Join(addr string) bool
 	Quit()
