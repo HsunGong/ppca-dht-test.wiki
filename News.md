@@ -1,6 +1,17 @@
 ## News 2019-07-29 : Test run
 
-after `go build` in test files, execute `./ppca-dht-test -l 0` will run all tests, which is also TA's offical test command.
+### No.1 Force Quit
+
+Target: quit without `transfering data`, or `telling others you are quitting`. We will check whether your data is still alive and your network is still alive.
+
+Currently, we don't have force quit tests. And no `interface` is added. Maybe Tomorrow we will give the `interface`.
+And you can test your `ForceQuit` function in advance. 
+
+**Telling me what you need in `ForceQuit`** in Issues and QQ are both accepted. **Deadline : Today**.
+
+### No.2 Normal Test
+
+After `go build` in test files, execute `./ppca-dht-test -l 0` will run all tests, which is also TA's offical test command.
 
 And if you want to test advanced test only, run with `-l 1`.
 
