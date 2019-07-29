@@ -1,4 +1,10 @@
-## How to run dht tests
+## News 2019-07-29 : Test run
+
+after `go build` in test files, execute `./ppca-dht-test -l 0` will run all tests, which is also TA's offical test command.
+
+And if you want to test advanced test only, run with `-l 1`.
+
+## News 2019-07-24 : How to run dht tests
 
 ### Step 1
 
