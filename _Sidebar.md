@@ -4,5 +4,6 @@
   * [Requirements](https://github.com/HsunGong/ppca-dht-test/wiki/Requirements)
   * [Tests](https://github.com/HsunGong/ppca-dht-test/wiki/Tests)
   * [Reference](https://github.com/HsunGong/ppca-dht-test/wiki/Reference)
+  * [News](https://github.com/HsunGong/ppca-dht-test/wiki/News)
 
 See [ACM Wiki](https://acm.sjtu.edu.cn/wiki/PPCA_2019) as well
