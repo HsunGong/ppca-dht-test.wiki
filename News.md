@@ -1,3 +1,18 @@
+## News 2019-07-31 : What you will submit?
+
+submit your git or http url to TA.
+
+Require: 
+(1) your repo needs to be public.
+(2) your repo folder-tree is like:
+
+- dht
+  - network
+  - userdef.go
+  - ... others
+
+Do like what written in [`ppca-dht-tst`](https://github.com/HsunGong/ppca-dht-test).
+
 ## News 2019-07-29 : Test run
 
 ### No.1 Force Quit
