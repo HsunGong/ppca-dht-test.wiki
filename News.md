@@ -1,4 +1,6 @@
-## News 2019-07-31 : What you will submit?
+## News 2019-07-31 : 
+
+### 1: What you will submit?
 
 submit your git or http url to TA.
 
@@ -12,6 +14,14 @@ Require:
   - ... others
 
 Good sample in [`ppca-dht-tst`](https://github.com/HsunGong/ppca-dht-test).
+
+### 2: 
+
+大家在本地测10次如果对的有7，8次，那么就可以交给我看看了。
+
+这个事情最后截止日期PPCA结束前一天。
+
+大家先在本地测好了再给我。
 
 ## News 2019-07-29 : Test run
 
