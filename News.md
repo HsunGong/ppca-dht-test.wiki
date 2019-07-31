@@ -6,12 +6,12 @@ Require:
 (1) your repo needs to be public.
 (2) your repo folder-tree is like:
 
-- dht
-  - network
-  - userdef.go
+- dht 
+  - network(may be it is a folder, maybe some folders)
+  - userdef.go # **ATTENTION**: in userdef.go, you have to change `import` to add `test`, e.g. I have 'chord', then I write `import test\chord`, while it may not work in your own computer.
   - ... others
 
-Do like what written in [`ppca-dht-tst`](https://github.com/HsunGong/ppca-dht-test).
+Good sample in [`ppca-dht-tst`](https://github.com/HsunGong/ppca-dht-test).
 
 ## News 2019-07-29 : Test run
 
